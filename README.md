@@ -1,27 +1,37 @@
 ## Hi there 👋
 
-
-
 I'm Will, a fullstack developer based in Sweden.
+I design and build projects that are meaningful to me — both creatively and technically.
+Every project I create is an opportunity to deepen my skills and explore new technologies.
 
-I desing and build things I find meaningful and valuable for my career in terms of skills and technologies used.
+My core stack includes:
 
-My main tech stack is React, Vue.js, TypeScript and Node.js. 
+- React
 
-I've got a lot of projects that all show my interests and my journey as a fullstack developer.
+- Vue.js
 
-- I'm currently working as an intern at Podmanager
+- TypeScript
 
-<!--
-**WillAxe/WillAxe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- Node.js
 
-Here are some ideas to get you started:
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working across the entire stack — from crafting intuitive frontend experiences to building scalable backend systems.
+
+----------------------------------------------------
+My repositories reflect:
+
+- My growth as a developer
+
+- Technologies I'm currently exploring
+
+- Problems I enjoy solving
+
+- Ideas I’ve turned into real applications
+
+- Each project represents a step in my fullstack journey.
+
+
+## FUN Facts:
+
+- Currently working as an Intern at Podmanager
+-  I love solving puzzles — so much that I built my own Sudoku application and solve puzzles during my commute
+- I have a strong interest in space and everything beyond our planet
